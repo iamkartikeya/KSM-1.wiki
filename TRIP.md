@@ -7,9 +7,14 @@
 Mussoorie is a hill station situated in the state of uttarakhand.It is a 
 
 5 Other hill stations 
-* Manali
-* shimla 
+Manali 
+Shimla 
+Ooty
+Pehalgam
+Srinagar
 
  
-|SL no|Place|Date|
+|SL.no|Place|Date|
 |------|-----|----|
+|1|Manali|13-01-2021|
+|2|Shimla|20-02-2021|
