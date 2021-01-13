@@ -15,3 +15,5 @@ Other hill stations
 |------|-----|----|
 |1|Manali|13-01-2021|
 |2|Shimla|20-02-2021|
+
+![Manali](![Beautiful-peaks-of-Himalayas-in-Manali-Valley](https://user-images.githubusercontent.com/77372205/104406493-7234b400-5585-11eb-89fe-fb15596a9ea5.jpg))
